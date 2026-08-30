@@ -1,4 +1,4 @@
-# TopupBuzz - Free Fire Top-Up Website
+ছ জো# TopupBuzz - Free Fire Top-Up Website
 
 A fully functional Free Fire top-up platform built with modern web technologies. This project provides a seamless and secure way for users to top up their Free Fire accounts, featuring a responsive design, admin dashboard, and secure payment integration.
 
@@ -83,4 +83,4 @@ This project is licensed under the MIT License. See the LICENSE file for details
 
 ---
 
-Thank you for checking out this project! Feel free to contribute or reach out for any questions.
+Thank you for checking out
